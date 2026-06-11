@@ -12,14 +12,12 @@ import PlaceOrder from "./pages/PlaceOrder.jsx";
 import Navlist from "./components/Navlist.jsx";
 
 function App() {
-	const [count, setCount] = useState(0);
-
 	return (
 		<div className="px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw]">
-			<Navlist />l
+			<Navlist />
 			<Routes>
 				<Route path="/" element={<Home />} />
-				<Route path="/collections" element={<Collections />} />
+				<Route path="/collection" element={<Collections />} />
 				<Route path="/about" element={<About />} />
 				<Route path="/contact" element={<Contact />} />
 				<Route path="/product/:productId" element={<Product />} />
@@ -27,8 +25,6 @@ function App() {
 				<Route path="/login" element={<Login />} />
 				<Route path="/place-orders" element={<PlaceOrder />} />
 				<Route path="/orders" element={<Orders />} />
-
-				{/* <Route path="/product" element={<Product />} /> */}
 			</Routes>
 		</div>
 	);
