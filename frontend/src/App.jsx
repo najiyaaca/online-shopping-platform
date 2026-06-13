@@ -10,6 +10,7 @@ import Cart from "./pages/Cart.jsx";
 import Login from "./pages/Login.jsx";
 import PlaceOrder from "./pages/PlaceOrder.jsx";
 import Navlist from "./components/Navlist.jsx";
+import Footer from "./components/Footer.jsx";
 
 function App() {
 	return (
@@ -26,6 +27,7 @@ function App() {
 				<Route path="/place-orders" element={<PlaceOrder />} />
 				<Route path="/orders" element={<Orders />} />
 			</Routes>
+			<Footer />
 		</div>
 	);
 }
