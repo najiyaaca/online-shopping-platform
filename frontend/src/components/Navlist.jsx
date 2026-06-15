@@ -15,7 +15,7 @@ function Navlist() {
 					<hr className="w-2/4 border-none h-[1.5px] bg-gray-700 hidden" />
 				</NavLink>
 				<NavLink
-					to="/collections"
+					to="/collection"
 					className={"flex flex-col items-center gap-1"}
 				>
 					<p>COLLECTION</p>
@@ -92,7 +92,7 @@ function Navlist() {
 						<NavLink
 							className={"py-2 pl-6 border"}
 							onClick={() => setVisible(false)}
-							to="/collections"
+							to="/collection"
 						>
 							COLLECTION
 						</NavLink>
