@@ -11,11 +11,13 @@ import Login from "./pages/Login.jsx";
 import PlaceOrder from "./pages/PlaceOrder.jsx";
 import Navlist from "./components/Navlist.jsx";
 import Footer from "./components/Footer.jsx";
+import SearchBar from "./components/SearchBar.jsx";
 
 function App() {
 	return (
 		<div className="px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw]">
 			<Navlist />
+			<SearchBar />
 			<Routes>
 				<Route path="/" element={<Home />} />
 				<Route path="/collection" element={<Collections />} />

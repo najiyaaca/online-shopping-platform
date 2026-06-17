@@ -1,9 +1,14 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 import { assets } from "../assets/assets";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
+import { ShopContext } from "../context/ShopContext";
 
 function Navlist() {
 	const [visible, setVisible] = useState();
+	const navigate = useNavigate();
+	const location = useLocation();
+
+	const { setShowSearch } = useContext(ShopContext);
 	return (
 		<div className="flex items-center justify-between py-5 font-medium w-full">
 			<NavLink to={"/"}>
@@ -32,6 +37,12 @@ function Navlist() {
 			</ul>
 			<div className="flex items-center gap-6">
 				<img
+					onClick={() => {
+						setShowSearch(true);
+						if (!location.pathname.includes("collection")) {
+							navigate("/collection");
+						}
+					}}
 					src={assets.search_icon}
 					className="cursor-pointer w-5"
 					alt="search"
